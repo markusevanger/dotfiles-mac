@@ -188,6 +188,9 @@ set -g history-limit 50000
 # start with mouse mode enabled
 set -g mouse on
 
+# clickable OSC 8 hyperlinks (Claude Code links) in Ghostty
+set -as terminal-features ',xterm-ghostty:hyperlinks'
+
 # wheel scroll uses tmux's built-in default binding (copy-mode -e) -- no override.
 # if the server starts aborting on scroll again, it's the copy-mode double-free
 # (tmux issues 4777 / 5302 / 5385, macOS arm64, needs days of uptime to trigger).
