@@ -51,3 +51,5 @@ font-family = 0xProtoNerdFontMono
 
 keybind = shift+enter=text:\n
 keybind = super+t=unbind
+
+macos-auto-secure-input = false
