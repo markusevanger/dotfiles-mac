@@ -18,13 +18,13 @@
 # Window index -> color (matches tmux.conf.local)
 color_for_window() {
   case "$1" in
-    1) echo "#d97a5b" ;; # orange
-    2) echo "#a6e3a1" ;; # green
-    3) echo "#cba6f7" ;; # mauve
-    4) echo "#f9e2af" ;; # yellow
-    5) echo "#f38ba8" ;; # pink
-    6) echo "#94e2d5" ;; # teal
-    *) echo "#6c7086" ;; # gray
+    1) echo "#c8553d" ;; # orange
+    2) echo "#40a02b" ;; # green
+    3) echo "#8839ef" ;; # purple
+    4) echo "#df8e1d" ;; # amber
+    5) echo "#d20f39" ;; # red
+    6) echo "#179299" ;; # teal
+    *) echo "#666666" ;; # gray
   esac
 }
 
@@ -59,7 +59,7 @@ while read -r port pid; do
       win=$(find_window "$pid")
       col=$(color_for_window "$win")
       if [ -n "$result" ]; then
-        result="${result}#[fg=#6c7086],#[fg=${col}]${port}"
+        result="${result}#[fg=#666666],#[fg=${col}]${port}"
       else
         result="#[fg=${col}]${port}"
       fi
@@ -69,4 +69,4 @@ done <<EOF
 $port_pids
 EOF
 
-[ -n "$result" ] && printf "#[fg=#6c7086]servers %s " "$result"
+[ -n "$result" ] && printf "#[fg=#666666]servers %s " "$result"

@@ -46,6 +46,12 @@
 background-opacity = 0.8
 background-blur = true
 font-family = 0xProtoNerdFontMono
+font-size = 14
+adjust-cell-height = 20%
+font-thicken = true
+window-padding-x = 12
+window-padding-y = 8
+window-padding-balance = true
 
 
 
@@ -53,3 +59,6 @@ keybind = shift+enter=text:\n
 keybind = super+t=unbind
 
 macos-auto-secure-input = false
+
+# Christmas mode (snow, lights, cottage). Comment out to disable.
+config-file = ?xmas

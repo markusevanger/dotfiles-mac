@@ -1,0 +1,12 @@
+# Christmas mode: dark winter theme + snow/lights/cottage shader.
+# Loaded from ./config via `config-file = ?xmas`. Expects the white tmux bar
+# (tmux.conf.local): the shader finds the bar by its pure #ffffff background.
+
+theme = Nocturnal Winter
+cursor-color = #f12d52
+
+custom-shader = ~/.config/ghostty/shaders/snow.glsl
+# Keep animating unfocused windows (otherwise snow stutters there). Costs some CPU.
+custom-shader-animation = always
+# Extend the bar's white into the window padding so the snowbank reaches the edges.
+window-padding-color = extend-always

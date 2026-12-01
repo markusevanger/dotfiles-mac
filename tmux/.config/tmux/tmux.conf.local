@@ -75,8 +75,8 @@ tmux_conf_theme_mode_bg="$tmux_conf_theme_colour_5"
 tmux_conf_theme_mode_attr="bold"
 
 # status bar base
-tmux_conf_theme_status_fg="$tmux_conf_theme_colour_3"
-tmux_conf_theme_status_bg="$tmux_conf_theme_colour_1"
+tmux_conf_theme_status_fg="#666666"
+tmux_conf_theme_status_bg="#ffffff"
 tmux_conf_theme_status_attr="none"
 
 # terminal title
@@ -84,29 +84,29 @@ tmux_conf_theme_terminal_title="#S · #W"
 
 # inactive windows — per-index color coding
 # 1=orange 2=green 3=mauve 4=yellow 5=pink 6=teal default=gray
-tmux_conf_theme_window_status_fg="$tmux_conf_theme_colour_3"
-tmux_conf_theme_window_status_bg="$tmux_conf_theme_colour_1"
+tmux_conf_theme_window_status_fg="#666666"
+tmux_conf_theme_window_status_bg="#ffffff"
 tmux_conf_theme_window_status_attr="none"
-tmux_conf_theme_window_status_format="#{?#{==:#{window_index},1},#[fg=#d97a5b bold]#I #W,#{?#{==:#{window_index},2},#[fg=#a6e3a1 bold]#I #W,#{?#{==:#{window_index},3},#[fg=#cba6f7 bold]#I #W,#{?#{==:#{window_index},4},#[fg=#f9e2af bold]#I #W,#{?#{==:#{window_index},5},#[fg=#f38ba8 bold]#I #W,#{?#{==:#{window_index},6},#[fg=#94e2d5 bold]#I #W,#[fg=#6c7086]#I #W}}}}}}"
+tmux_conf_theme_window_status_format="#{?#{==:#{window_index},1},#[fg=#c8553d bold]#I #W,#{?#{==:#{window_index},2},#[fg=#40a02b bold]#I #W,#{?#{==:#{window_index},3},#[fg=#8839ef bold]#I #W,#{?#{==:#{window_index},4},#[fg=#df8e1d bold]#I #W,#{?#{==:#{window_index},5},#[fg=#d20f39 bold]#I #W,#{?#{==:#{window_index},6},#[fg=#179299 bold]#I #W,#[fg=#666666]#I #W}}}}}}"
 
 # active window — per-index colored background
-tmux_conf_theme_window_status_current_fg="$tmux_conf_theme_colour_1"
-tmux_conf_theme_window_status_current_bg="$tmux_conf_theme_colour_4"
+tmux_conf_theme_window_status_current_fg="#ffffff"
+tmux_conf_theme_window_status_current_bg="#1e66f5"
 tmux_conf_theme_window_status_current_attr="bold"
-tmux_conf_theme_window_status_current_format="#{?#{==:#{window_index},1},#[fg=#1e1e2e bg=#d97a5b] #I #W ,#{?#{==:#{window_index},2},#[fg=#1e1e2e bg=#a6e3a1] #I #W ,#{?#{==:#{window_index},3},#[fg=#1e1e2e bg=#cba6f7] #I #W ,#{?#{==:#{window_index},4},#[fg=#1e1e2e bg=#f9e2af] #I #W ,#{?#{==:#{window_index},5},#[fg=#1e1e2e bg=#f38ba8] #I #W ,#{?#{==:#{window_index},6},#[fg=#1e1e2e bg=#94e2d5] #I #W ,#[fg=#1e1e2e bg=#89b4fa] #I #W }}}}}}"
+tmux_conf_theme_window_status_current_format="#{?#{==:#{window_index},1},#[fg=#ffffff bg=#c8553d] #I #W ,#{?#{==:#{window_index},2},#[fg=#ffffff bg=#40a02b] #I #W ,#{?#{==:#{window_index},3},#[fg=#ffffff bg=#8839ef] #I #W ,#{?#{==:#{window_index},4},#[fg=#ffffff bg=#df8e1d] #I #W ,#{?#{==:#{window_index},5},#[fg=#ffffff bg=#d20f39] #I #W ,#{?#{==:#{window_index},6},#[fg=#ffffff bg=#179299] #I #W ,#[fg=#ffffff bg=#1e66f5] #I #W }}}}}}"
 
 # activity/bell — visible highlight for background activity
-tmux_conf_theme_window_status_activity_fg="$tmux_conf_theme_colour_10"
-tmux_conf_theme_window_status_activity_bg="$tmux_conf_theme_colour_2"
+tmux_conf_theme_window_status_activity_fg="#8839ef"
+tmux_conf_theme_window_status_activity_bg="#ffffff"
 tmux_conf_theme_window_status_activity_attr="bold"
 
-tmux_conf_theme_window_status_bell_fg="$tmux_conf_theme_colour_5"
+tmux_conf_theme_window_status_bell_fg="#df8e1d"
 tmux_conf_theme_window_status_bell_bg="default"
 tmux_conf_theme_window_status_bell_attr="blink,bold"
 
 # last window — slightly highlighted
-tmux_conf_theme_window_status_last_fg="$tmux_conf_theme_colour_4"
-tmux_conf_theme_window_status_last_bg="$tmux_conf_theme_colour_2"
+tmux_conf_theme_window_status_last_fg="#1e66f5"
+tmux_conf_theme_window_status_last_bg="#ffffff"
 tmux_conf_theme_window_status_last_attr="none"
 
 # flat separators
@@ -120,13 +120,13 @@ tmux_conf_theme_status_left=" #S | #{pretty_pane_current_path} "
 tmux_conf_theme_status_right=" #{prefix}#(~/.config/tmux/dev-ports.sh) %R "
 
 # status left style (session = green, path = surface)
-tmux_conf_theme_status_left_fg="$tmux_conf_theme_colour_1,$tmux_conf_theme_colour_7"
-tmux_conf_theme_status_left_bg="$tmux_conf_theme_colour_9,$tmux_conf_theme_colour_2"
+tmux_conf_theme_status_left_fg="#ffffff,#444444"
+tmux_conf_theme_status_left_bg="#d20f39,#ffffff"
 tmux_conf_theme_status_left_attr="bold,none"
 
 # status right style
-tmux_conf_theme_status_right_fg="$tmux_conf_theme_colour_7"
-tmux_conf_theme_status_right_bg="$tmux_conf_theme_colour_2"
+tmux_conf_theme_status_right_fg="#444444"
+tmux_conf_theme_status_right_bg="#ffffff"
 tmux_conf_theme_status_right_attr="none"
 
 # indicators
@@ -136,7 +136,7 @@ tmux_conf_theme_pairing_bg="none"
 tmux_conf_theme_pairing_attr="none"
 
 tmux_conf_theme_prefix="⌨"
-tmux_conf_theme_prefix_fg="$tmux_conf_theme_colour_5"
+tmux_conf_theme_prefix_fg="#df8e1d"
 tmux_conf_theme_prefix_bg="none"
 tmux_conf_theme_prefix_attr="none"
 
